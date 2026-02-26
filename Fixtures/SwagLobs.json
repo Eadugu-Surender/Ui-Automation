@@ -1,0 +1,15 @@
+{
+"PageTitle":"Swag Labs",
+"FirstName":"Test",
+"LastName":"User",
+"PostalCode":"500035",
+"Username":"standard_user",
+"Password":"secret_sauce",
+"WrongPassword":"Test@123",
+"Username Error Message":"Epic sadface: Username is required",
+"Password Error Message":"Epic sadface: Password is required",
+"Credentials Error Message":"Epic sadface: Username and password do not match any user in this service",
+"ProductName":"Sauce Labs Fleece Jacket",
+"OrderConfirmationMessage":"Thank you for your order!",
+"SauceLabsBackpackProduct":"Sauce Labs Backpack"
+}
